@@ -1,41 +1,433 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>JP Studio Digital | Vídeo, Design e Automação</title>
-<meta name="description" content="Edição de vídeo, animação, design gráfico e automações com IA para redes sociais e lojas online.">
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JP Studio Digital | Vídeo, design e automação com IA</title>
+<meta name="description" content="Estúdio digital: edição de vídeo, animação, design, automações para WhatsApp e páginas web. Projetos reais, entrega rápida.">
+<meta property="og:title" content="JP Studio Digital">
+<meta property="og:description" content="Vídeo, design e automação com IA. Projetos reais, entrega rápida.">
+<meta property="og:image" content="https://jpstudio-digital.github.io/img/work/membros.jpg">
+<meta name="theme-color" content="#0c0c0b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
+:root{
+  --bg:#0c0c0b; --bg2:#131311; --bg3:#1a1a17; --line:#2a2925; --ink:#f3f0e8; --mute:#b4b0a5; --dim:#8a867c;
+  --acc:#d6b36c; --acc-ink:#1a1408; --ok:#7bd88f;
+  --serif:'Instrument Serif',Georgia,serif; --sans:'Manrope',system-ui,sans-serif;
+  --wrap:1180px; --r:14px;
+}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Segoe UI',Arial,sans-serif;background:#0e0726;color:#fff;line-height:1.5}
-header{padding:64px 6% 40px;background:radial-gradient(circle at 80% 0,#5b1fd1 0,#0e0726 60%)}
-h1{font-size:clamp(34px,6vw,64px);line-height:1.05}
-h1 span{color:#ffd400}
-header p{max-width:640px;margin-top:16px;font-size:19px;opacity:.85}
-section{padding:40px 6%}
-h2{font-size:28px;margin-bottom:22px}
-.serv{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
-.card{background:#1b0f45;border:1px solid #3a2a7a;border-radius:14px;padding:20px}
-.card b{display:block;font-size:18px;margin-bottom:6px;color:#ffd400}
-.card span{opacity:.85;font-size:15px}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px}
-.gal figure{background:#1b0f45;border-radius:14px;overflow:hidden;border:1px solid #3a2a7a}
-.gal img{width:100%;display:block}
-figcaption{padding:12px 16px;font-size:14px;opacity:.85}
-.wide{grid-column:1/-1}
-footer{padding:36px 6% 56px;opacity:.7;font-size:14px}
-</style></head><body>
-<header><h1>JP Studio <span>Digital</span></h1>
-<p>Vídeos, animações, artes e automações com IA para redes sociais e lojas online. Entrega rápida, visual profissional e ajustes até ficar do jeito que você quer.</p></header>
-<section><h2>O que eu faço</h2><div class="serv">
-<div class="card"><b>Edição de vídeo</b><span>Reels, Shorts e cortes de lives, com legendas, zoom e tratamento de som.</span></div>
-<div class="card"><b>Animação e motion</b><span>Vinhetas, textos animados e vídeos explicativos.</span></div>
-<div class="card"><b>Design gráfico</b><span>Banners, posts, carrosséis e miniaturas.</span></div>
-<div class="card"><b>Locução</b><span>Narração para vídeos e anúncios.</span></div>
-<div class="card"><b>Automação e chatbots</b><span>Atendimento e envio de ofertas no WhatsApp e Instagram.</span></div>
-<div class="card"><b>Páginas web</b><span>Landing pages e pequenos sistemas.</span></div></div></section>
-<section><h2>Portfólio: artes para loja de games</h2><p style="margin-bottom:18px;opacity:.8">Exemplos criados para uma loja fictícia (PixelCash Games), em vários formatos.</p>
-<div class="gal">
-<figure class="wide"><img src="img/banner-desktop.png" alt="Banner desktop Black Friday"><figcaption>Banner promocional para site (desktop)</figcaption></figure>
-<figure><img src="img/banner-mobile.png" alt="Banner mobile Black Friday"><figcaption>Versão para celular</figcaption></figure>
-<figure><img src="img/post-social.png" alt="Post para Instagram"><figcaption>Post para redes sociais</figcaption></figure>
-<figure class="wide"><img src="img/discord-promo.png" alt="Anúncio para Discord"><figcaption>Anúncio para Discord</figcaption></figure>
-</div></section>
-<footer>JP Studio Digital. Contato pela plataforma em que você me encontrou.</footer>
-</body></html>
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 28px}
+.eyebrow{font:600 12px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--acc)}
+h1,h2,h3{font-weight:400;font-family:var(--serif);letter-spacing:.005em;word-spacing:.06em;text-wrap:balance}
+em{font-style:italic;color:var(--acc)}
+p{text-wrap:pretty}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(12,12,11,.86);backdrop-filter:saturate(1.2) blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:28px;height:68px}
+.logo{font:400 26px/1 var(--serif);letter-spacing:-.01em}
+.logo b{font-weight:400;color:var(--acc)}
+.nav nav{display:flex;gap:26px;margin-left:auto;font-size:14px;color:var(--mute)}
+.nav nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:10px;height:46px;padding:0 22px;border-radius:999px;font:600 14px/1 var(--sans);transition:transform .15s ease,background .15s ease,border-color .15s}
+.btn:focus-visible,.chip:focus-visible,summary:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.btn-acc{background:var(--acc);color:var(--acc-ink)}
+.btn-acc:hover{background:#e3c482;transform:translateY(-1px)}
+.btn-ghost{border:1px solid var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--mute)}
+.nav .btn{height:40px;padding:0 18px}
+
+/* hero */
+.hero{padding:96px 0 56px}
+.hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:56px;align-items:end}
+.hero h1{font-size:clamp(46px,7.2vw,96px);line-height:.98;margin-top:22px}
+.hero .lead{max-width:560px;margin-top:28px;font-size:18px;color:var(--mute)}
+.hero .ctas{display:flex;gap:12px;margin-top:36px;flex-wrap:wrap}
+.hero-side{border-left:1px solid var(--line);padding-left:28px;display:grid;gap:22px}
+.status{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--ink)}
+.status i{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px rgba(123,216,143,.15)}
+.hero-side dl{display:grid;gap:16px}
+.hero-side dt{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.hero-side dd{font-size:15px;color:var(--ink);margin-top:2px}
+
+/* strip */
+.strip{padding:18px 0 88px}
+.strip-row{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.strip-row img{border-radius:10px;aspect-ratio:16/9;object-fit:cover;width:100%;filter:saturate(.8) brightness(.92);transition:filter .2s,transform .2s}
+.strip-row img:hover{filter:none;transform:translateY(-2px)}
+.strip-cap{margin-top:14px;font-size:13px;color:var(--mute)}
+
+/* section head */
+.sec{padding:96px 0;border-top:1px solid var(--line)}
+.sec-head{display:flex;align-items:end;justify-content:space-between;gap:32px;margin-bottom:44px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(38px,5vw,64px);line-height:1;margin-top:14px}
+.sec-head p{max-width:420px;color:var(--mute)}
+
+/* filters */
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:40px}
+.chip{height:38px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--mute);font:600 13px/1 var(--sans);cursor:pointer;transition:all .15s}
+.chip:hover{color:var(--ink);border-color:var(--mute)}
+.chip[aria-pressed=true]{background:var(--acc);color:var(--acc-ink);border-color:var(--acc)}
+
+/* cases */
+.cases{display:grid;gap:28px}
+.case{display:grid;grid-template-columns:1.1fr .9fr;gap:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--bg2)}
+.case.flip .media{order:2}
+.case[hidden]{display:none}
+.media{position:relative;background:var(--bg3);min-height:360px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.browser{width:calc(100% - 40px);margin:36px 0;border-radius:10px;overflow:hidden;border:1px solid #33322d;box-shadow:0 30px 60px rgba(0,0,0,.5);position:relative;z-index:1;background:#0a0a0a}
+.browser .bar{height:26px;background:#1d1d1a;display:flex;align-items:center;gap:6px;padding:0 10px}
+.browser .bar i{width:8px;height:8px;border-radius:50%;background:#3a3934}
+.browser img{width:100%}
+.body{padding:40px 40px 36px;display:flex;flex-direction:column}
+.case-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.num{font:400 15px/1 var(--serif);color:var(--dim)}
+.state{font-size:12px;font-weight:600;padding:6px 10px;border-radius:999px;border:1px solid var(--line);color:var(--mute);white-space:nowrap}
+.state.live{color:var(--ok);border-color:rgba(123,216,143,.35)}
+.case h3{font-size:clamp(28px,3vw,38px);line-height:1.1;margin:18px 0 12px}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:24px}
+.tags span{font-size:12px;color:var(--mute);background:var(--bg3);border:1px solid var(--line);padding:4px 10px;border-radius:6px}
+.dsr{display:grid;gap:16px;margin-top:auto}
+.dsr div{display:grid;grid-template-columns:96px 1fr;gap:14px;padding-top:16px;border-top:1px solid var(--line)}
+.dsr b{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);font-weight:600;padding-top:3px}
+.dsr p{font-size:15px;color:#d8d4ca}
+
+/* media variants */
+.phone{width:270px;border-radius:30px;border:8px solid #000;box-shadow:0 0 0 1px #333,0 30px 60px rgba(0,0,0,.55);overflow:hidden;position:relative;z-index:1;margin:36px 0;aspect-ratio:390/820}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:top}
+.glow{position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(214,179,108,.18),transparent 65%)}
+.wa{width:min(360px,86%);position:relative;z-index:1;margin:36px 0 48px}
+.wa-head{display:flex;align-items:center;gap:12px;background:#1f2c34;padding:12px 14px;border-radius:14px 14px 0 0}
+.wa-head img{width:38px;height:38px;border-radius:50%}
+.wa-head b{font-size:14px;display:block}
+.wa-head small{font-size:12px;color:#8fa3ad}
+.wa-chat{background:#0b141a;padding:16px 14px 18px;border-radius:0 0 14px 14px;border:1px solid #1f2c34;border-top:0}
+.bubble{background:#005c4b;border-radius:10px 10px 10px 2px;padding:8px 10px 6px;font:400 13.5px/1.45 var(--sans);color:#e9edef;max-width:92%}
+.bubble .ph{width:100%;aspect-ratio:1;object-fit:cover;border-radius:7px;margin-bottom:8px;background:#fff}
+.bubble s{opacity:.75}
+.bubble .t{display:block;text-align:right;font-size:11px;color:#a6c9c0;margin-top:2px}
+.wa-note{position:absolute;bottom:14px;left:16px;right:16px;text-align:center;font-size:12px;color:var(--mute)}
+.thumbs{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:28px;width:100%}
+.thumbs img{border-radius:8px;aspect-ratio:16/9;object-fit:cover;width:100%}
+.banners{display:grid;gap:10px;padding:28px;width:100%}
+.banners .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.banners img{border-radius:8px;width:100%}
+
+/* services */
+.svc{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
+.svc li{list-style:none;display:grid;grid-template-columns:56px 1fr;gap:8px;padding:28px 28px 28px 0;border-bottom:1px solid var(--line)}
+.svc li:nth-child(odd){border-right:1px solid var(--line)}
+.svc li:nth-child(even){padding-left:28px}
+.svc .n{font:400 18px/1.3 var(--serif);color:var(--dim)}
+.svc h3{font-size:26px;line-height:1.1;margin-bottom:6px}
+.svc p{color:var(--mute);font-size:15px}
+.svc .deliv{margin-top:10px;font-size:13px;color:var(--ink)}
+.svc .deliv span{color:var(--dim)}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.steps li{list-style:none;padding:30px 26px;border-right:1px solid var(--line);background:var(--bg2)}
+.steps li:last-child{border-right:0}
+.steps .n{font:400 44px/1 var(--serif);color:var(--acc)}
+.steps h3{font:600 16px/1.3 var(--sans);margin:18px 0 8px}
+.steps p{font-size:14.5px;color:var(--mute)}
+
+/* faq */
+.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:first-child{border-top:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:22px 40px 22px 0;font:600 17px/1.4 var(--sans);position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:50%;margin-top:-13px;font:400 26px/1 var(--serif);color:var(--acc);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 40px 22px 0;color:var(--mute)}
+
+/* contact */
+.cta{padding:110px 0;border-top:1px solid var(--line);text-align:left}
+.cta h2{font-size:clamp(44px,6.4vw,84px);line-height:1;max-width:900px}
+.cta p{margin-top:22px;max-width:560px;color:var(--mute);font-size:18px}
+.cta .box{margin-top:36px;display:inline-flex;align-items:center;gap:14px;border:1px solid var(--line);border-radius:999px;padding:14px 22px 14px 16px;font-size:15px}
+.cta .box i{width:30px;height:30px;border-radius:50%;background:var(--acc);display:grid;place-items:center;color:var(--acc-ink);font-style:normal;font-weight:700;flex:0 0 30px}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--dim);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+/* responsive */
+@media (max-width:980px){
+  .hero-grid,.faq{grid-template-columns:1fr;gap:40px}
+  .hero-side{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:28px}
+  .case,.case.flip{grid-template-columns:1fr}
+  .case.flip .media{order:0}
+  .steps{grid-template-columns:1fr 1fr}
+  .steps li:nth-child(2){border-right:0}
+  .steps li:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .strip-row{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:720px){
+  .wrap{padding:0 20px}
+  .nav nav{display:none}
+  .nav .btn{margin-left:auto}
+  .hero{padding:64px 0 40px}
+  .hero .lead{font-size:17px}
+  .sec{padding:72px 0}
+  .body{padding:28px 22px}
+  .media{min-height:300px}
+  .dsr div{grid-template-columns:1fr;gap:4px}
+  .svc{grid-template-columns:1fr}
+  .svc li:nth-child(n){padding:24px 0;border-right:0}
+  .steps{grid-template-columns:1fr}
+  .steps li{border-right:0;border-bottom:1px solid var(--line)}
+  .steps li:last-child{border-bottom:0}
+  .strip-row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:0 20px 6px}
+  .strip-row img{flex:0 0 72%;scroll-snap-align:start}
+  .thumbs,.banners{padding:18px}
+  .cta{padding:80px 0}
+  .cta .box{border-radius:16px;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#topo" class="logo">JP Studio <b>Digital</b></a>
+    <nav aria-label="Seções">
+      <a href="#trabalhos">Trabalhos</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#processo">Como trabalho</a>
+      <a href="#perguntas">Perguntas</a>
+    </nav>
+    <a href="#contato" class="btn btn-acc">Pedir orçamento</a>
+  </div>
+</header>
+
+<main id="topo">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Estúdio digital · Brasil</span>
+        <h1>Vídeo, design e automação que <em>trabalham por você.</em></h1>
+        <p class="lead">Produzo vídeos para redes sociais, artes e páginas web, e crio robôs que fazem o trabalho repetitivo no WhatsApp. Tudo com IA, revisado à mão antes de chegar até você.</p>
+        <div class="ctas">
+          <a href="#trabalhos" class="btn btn-acc">Ver trabalhos</a>
+          <a href="#servicos" class="btn btn-ghost">O que eu faço</a>
+        </div>
+      </div>
+      <aside class="hero-side">
+        <div class="status"><i></i>Aceitando novos projetos</div>
+        <dl>
+          <div><dt>Especialidade</dt><dd>Vídeos curtos, animação e automação</dd></div>
+          <div><dt>Prazo típico</dt><dd>2 a 5 dias, com ajustes incluídos</dd></div>
+          <div><dt>Atendimento</dt><dd>Pela plataforma onde você me encontrou</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <section class="strip" aria-label="Amostra de miniaturas produzidas">
+    <div class="wrap">
+      <div class="strip-row">
+        <img src="img/work/padre.jpg" alt="Miniatura: Oração da noite pela família" loading="lazy">
+        <img src="img/work/numeros.jpg" alt="Miniatura: Todo número que quebra sua calculadora" loading="lazy">
+        <img src="img/work/ecossistema.jpg" alt="Miniatura: 5 gatos, 25 anos depois" loading="lazy">
+        <img src="img/work/invencao.jpg" alt="Miniatura: A IA toma o Brasil" loading="lazy">
+        <img src="img/work/manu.jpg" alt="Miniatura: Não vá pra casa" loading="lazy">
+        <img src="img/work/silentdon.jpg" alt="Miniatura: They fear him" loading="lazy">
+      </div>
+      <p class="strip-cap">Miniaturas de canais próprios no YouTube, em português, espanhol e inglês.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="trabalhos">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><span class="eyebrow">Trabalhos selecionados</span><h2>Projetos <em>reais</em>, no ar.</h2></div>
+        <p>Cada projeto contado em três partes: o problema, o que eu construí e onde ele está hoje.</p>
+      </div>
+
+      <div class="chips" role="group" aria-label="Filtrar por área">
+        <button class="chip" aria-pressed="true" data-f="todos">Todos</button>
+        <button class="chip" aria-pressed="false" data-f="auto">Automação</button>
+        <button class="chip" aria-pressed="false" data-f="web">Web</button>
+        <button class="chip" aria-pressed="false" data-f="video">Vídeo</button>
+        <button class="chip" aria-pressed="false" data-f="design">Design</button>
+      </div>
+
+      <div class="cases">
+        <article class="case" data-cat="auto">
+          <div class="media">
+            <div class="glow"></div>
+            <div class="wa" aria-label="Exemplo do formato de post do robô">
+              <div class="wa-head"><img src="img/work/superoferta.jpg" alt=""><div><b>SUPER OFERTA</b><small>grupo de ofertas</small></div></div>
+              <div class="wa-chat">
+                <div class="bubble">
+                  <img class="ph" src="img/work/post-tenis.jpg" alt="Foto do produto com marca d'água do grupo" loading="lazy">
+                  <b>Tênis New Balance 550</b><br><br>
+                  ❌ De: <s>R$ 799,99</s><br>
+                  ✅ Por: <b>R$ 367,08</b> 🔥 no pix 🔻 <b>-54%</b><br><br>
+                  👉 <b>Pegar promoção:</b> link de afiliado<br><br>
+                  Loja oficial no Mercado Livre!
+                  <span class="t">14:32</span>
+                </div>
+              </div>
+            </div>
+            <span class="wa-note">Post real do robô, com marca d'água automática. Preço "de" ilustrativo.</span>
+          </div>
+          <div class="body">
+            <div class="case-top"><span class="num">01</span><span class="state live">Em operação</span></div>
+            <h3>Robô de ofertas que posta sozinho no WhatsApp</h3>
+            <div class="tags"><span>Automação</span><span>WhatsApp</span><span>API Shopee</span><span>Mercado Livre</span></div>
+            <div class="dsr">
+              <div><b>Desafio</b><p>Manter um grupo de ofertas ativo o dia todo exige achar promoções, gerar links de afiliado e postar dezenas de vezes por dia, à mão.</p></div>
+              <div><b>Solução</b><p>Um robô busca ofertas na Shopee e no Mercado Livre, filtra por desconto, nota e vendas, monta o post com foto e marca d'água e publica no grupo em horários variados. Tem painel para ligar, desligar e ajustar tudo.</p></div>
+              <div><b>Resultado</b><p>No ar, postando sozinho das 8h às 23h, sem repetir produto e com controle de variedade entre categorias.</p></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="case flip" data-cat="web">
+          <div class="media"><div class="glow"></div><div class="browser"><div class="bar"><i></i><i></i><i></i></div><img src="img/work/membros.jpg" alt="Tela inicial da área de membros" loading="lazy"></div></div>
+          <div class="body">
+            <div class="case-top"><span class="num">02</span><span class="state">Protótipo pronto</span></div>
+            <h3>Área de membros para um canal de música católica</h3>
+            <div class="tags"><span>Web app</span><span>UX</span><span>Mobile first</span><span>Áudio</span></div>
+            <div class="dsr">
+              <div><b>Desafio</b><p>O público é mais velho e pouco acostumado com tecnologia. Uma área cheia de menus, como as de streaming, confundia.</p></div>
+              <div><b>Solução</b><p>Redesenhei do zero com apenas 4 abas, letras grandes e um único botão principal por tela: a oração do dia, uma jornada de 21 dias e o player de músicas.</p></div>
+              <div><b>Resultado</b><p>Protótipo navegável aprovado, com músicas reais do canal, pronto para implantação.</p></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-cat="web">
+          <div class="media"><div class="glow"></div><div class="phone"><img src="img/work/rifa.jpg" alt="Página da rifa online no celular" loading="lazy"></div></div>
+          <div class="body">
+            <div class="case-top"><span class="num">03</span><span class="state live">No ar</span></div>
+            <h3>Rifa online com Pix confirmado automaticamente</h3>
+            <div class="tags"><span>Web</span><span>Pix Mercado Pago</span><span>Banco de dados</span><span>Painel admin</span></div>
+            <div class="dsr">
+              <div><b>Desafio</b><p>Vender números pelo direct gerava confusão: número reservado duas vezes, comprovante perdido e controle em papel.</p></div>
+              <div><b>Solução</b><p>Página onde a pessoa escolhe os números e paga por Pix. O pagamento é confirmado sozinho, o número fica reservado por 15 minutos e é liberado se o Pix não cair. Painel para editar prêmio, preço e sorteio.</p></div>
+              <div><b>Resultado</b><p>No ar, com vendas reais e 66 testes automáticos garantindo que nenhum número seja vendido duas vezes.</p></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="case flip" data-cat="video design">
+          <div class="media">
+            <div class="thumbs">
+              <img src="img/work/padre.jpg" alt="" loading="lazy"><img src="img/work/silentdon.jpg" alt="" loading="lazy">
+              <img src="img/work/numeros.jpg" alt="" loading="lazy"><img src="img/work/manu.jpg" alt="" loading="lazy">
+              <img src="img/work/ecossistema.jpg" alt="" loading="lazy"><img src="img/work/invencao.jpg" alt="" loading="lazy">
+            </div>
+          </div>
+          <div class="body">
+            <div class="case-top"><span class="num">04</span><span class="state live">Publicação diária</span></div>
+            <h3>Produção completa de canais no YouTube</h3>
+            <div class="tags"><span>Roteiro</span><span>Edição</span><span>Animação</span><span>Locução</span><span>Música com IA</span><span>Miniaturas</span></div>
+            <div class="dsr">
+              <div><b>Desafio</b><p>Publicar todo dia, em nichos diferentes, sem perder qualidade nem a identidade de cada canal.</p></div>
+              <div><b>Solução</b><p>Um processo de produção que cobre roteiro, voz, música, animação, edição e miniatura. Cada vídeo é comparado com o que está viralizando lá fora antes de ir ao ar.</p></div>
+              <div><b>Resultado</b><p>Canais próprios em vários nichos (música, curiosidades, animação e documentário), com métricas reais acompanhadas a cada vídeo.</p></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-cat="design">
+          <div class="media">
+            <div class="banners">
+              <img src="img/banner-desktop.jpg" alt="Banner de Black Friday para site" loading="lazy">
+              <div class="row"><img src="img/post-social.jpg" alt="Post para Instagram" loading="lazy"><img src="img/banner-mobile.jpg" alt="Banner para celular" loading="lazy"></div>
+            </div>
+          </div>
+          <div class="body">
+            <div class="case-top"><span class="num">05</span><span class="state">Projeto conceito</span></div>
+            <h3>Kit de campanha para loja de games</h3>
+            <div class="tags"><span>Design gráfico</span><span>Banners</span><span>Redes sociais</span><span>Discord</span></div>
+            <div class="dsr">
+              <div><b>Desafio</b><p>Lojas de produtos digitais precisam de artes chamativas em muitos formatos ao mesmo tempo, mantendo a mesma cara.</p></div>
+              <div><b>Solução</b><p>Um sistema visual único aplicado a banner de site, versão para celular, post de Instagram e anúncio para Discord.</p></div>
+              <div><b>Resultado</b><p>Feito para uma marca fictícia, para mostrar o estilo. Os mesmos formatos se adaptam à identidade da sua loja.</p></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="servicos">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><span class="eyebrow">Serviços</span><h2>O que eu posso <em>fazer por você.</em></h2></div>
+        <p>Você recebe o arquivo pronto para publicar ou o sistema funcionando, não um rascunho.</p>
+      </div>
+      <ul class="svc">
+        <li><span class="n">01</span><div><h3>Edição de vídeo</h3><p>Reels, Shorts, TikTok e cortes de lives, com legendas, zoom, transições e tratamento de som.</p><div class="deliv"><span>Entrega:</span> vídeo pronto em 9:16 ou 16:9</div></div></li>
+        <li><span class="n">02</span><div><h3>Animação e motion</h3><p>Vinhetas, textos animados, vídeos explicativos e animações em estilo 2D.</p><div class="deliv"><span>Entrega:</span> MP4 em alta resolução</div></div></li>
+        <li><span class="n">03</span><div><h3>Design gráfico</h3><p>Miniaturas, posts, carrosséis, banners e kits de campanha em vários formatos.</p><div class="deliv"><span>Entrega:</span> PNG/JPG em todos os tamanhos</div></div></li>
+        <li><span class="n">04</span><div><h3>Locução e música</h3><p>Narração com voz natural para vídeos e anúncios, jingles e trilhas sob medida.</p><div class="deliv"><span>Entrega:</span> áudio em MP3 ou WAV</div></div></li>
+        <li><span class="n">05</span><div><h3>Automação e chatbots</h3><p>Robôs para WhatsApp e Instagram: atendimento, respostas automáticas e envio de ofertas.</p><div class="deliv"><span>Entrega:</span> sistema rodando, com painel e manual</div></div></li>
+        <li><span class="n">06</span><div><h3>Páginas e sistemas web</h3><p>Landing pages, áreas de membros e sistemas com pagamento por Pix.</p><div class="deliv"><span>Entrega:</span> site no ar, no seu domínio</div></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec" id="processo">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><span class="eyebrow">Como trabalho</span><h2>Simples, do pedido <em>à entrega.</em></h2></div>
+      </div>
+      <ol class="steps">
+        <li><span class="n">1</span><h3>Entendo o objetivo</h3><p>Antes do orçamento, alinho o que você quer, para quem é e qual o prazo.</p></li>
+        <li><span class="n">2</span><h3>Mostro uma amostra</h3><p>Quando faz sentido, faço uma prévia curta para você aprovar o estilo antes de seguir.</p></li>
+        <li><span class="n">3</span><h3>Produzo e reviso</h3><p>Cada entrega passa por revisão de qualidade antes de chegar até você.</p></li>
+        <li><span class="n">4</span><h3>Ajusto até ficar certo</h3><p>Ajustes inclusos dentro do combinado, até o resultado ficar do seu jeito.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec" id="perguntas">
+    <div class="wrap faq">
+      <div class="sec-head" style="display:block"><span class="eyebrow">Perguntas</span><h2>Antes de <em>fechar.</em></h2></div>
+      <div>
+        <details><summary>Quanto tempo leva uma entrega?</summary><p>Vídeos curtos e artes costumam ficar prontos em 2 dias. Animações, automações e sites dependem do tamanho, e o prazo é combinado antes de começar.</p></details>
+        <details><summary>Os ajustes estão inclusos?</summary><p>Sim. Os ajustes dentro do que foi combinado estão inclusos. Mudanças de escopo são orçadas à parte, sempre avisando antes.</p></details>
+        <details><summary>Você usa inteligência artificial?</summary><p>Sim, como ferramenta para ganhar velocidade em voz, música, imagem e código. Toda entrega é revisada antes de chegar até você.</p></details>
+        <details><summary>Posso pedir uma amostra antes?</summary><p>Em vídeos e artes, sim. Faço uma prévia curta para você aprovar o estilo antes do restante.</p></details>
+        <details><summary>Como faço para contratar?</summary><p>Pela plataforma de freelancers em que você encontrou este portfólio. Lá combinamos escopo, prazo e pagamento com segurança.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="contato">
+    <div class="wrap">
+      <span class="eyebrow">Vamos conversar</span>
+      <h2 style="margin-top:18px">Tem um projeto em mente? <em>Me conta a ideia.</em></h2>
+      <p>Respondo com uma proposta clara: o que vou entregar, em quanto tempo e por quanto.</p>
+      <div class="box"><i>→</i>Envie sua mensagem pela plataforma onde você me encontrou.</div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 JP Studio Digital</span><span>Vídeo · Design · Automação · Web</span></div></footer>
+
+<script>
+(function(){
+  var chips=document.querySelectorAll('.chip'), cases=document.querySelectorAll('.case');
+  chips.forEach(function(c){c.addEventListener('click',function(){
+    var f=c.dataset.f;
+    chips.forEach(function(x){x.setAttribute('aria-pressed',x===c?'true':'false')});
+    cases.forEach(function(el){el.hidden=!(f==='todos'||el.dataset.cat.split(' ').indexOf(f)>-1)});
+  })});
+})();
+</script>
+</body>
+</html>
